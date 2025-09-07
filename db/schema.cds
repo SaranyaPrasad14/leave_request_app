@@ -48,3 +48,12 @@ entity LeaveRequests:cuid{
     reason: String;
     status:Association to LeaveStatus;
 }
+entity LeaveType:CodeDesc{}
+entity LeaveStatus:CodeDesc{}
+entity AttendanceStatus:CodeDesc{}
+entity Attendance:cuid,managed{
+    employee:Association to Employee;
+    date:Date;
+    status:Association to AttendanceStatus;
+    remark:String;
+}

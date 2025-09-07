@@ -6,4 +6,8 @@ service LeaveRequestService {
     entity Designations as projection on model.Designations;
     entity Status       as projection on model.Status;
     entity LeaveRequests as projection on model.LeaveRequests;
+    entity LeaveType as projection on model.LeaveType;
+    entity LeaveStatus as projection on model.LeaveStatus;
+    entity AttendanceStatus as projection on model.AttendanceStatus;
+    entity Attendance as projection on model.Attendance;
 }
