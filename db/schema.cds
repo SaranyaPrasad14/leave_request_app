@@ -40,7 +40,7 @@ entity FamilyMembers:cuid {
     address      : String(100);
     relationship : String(20);
 }
-entity LeaveRequests:cuid{
+entity LeaveRequests:cuid,managed{
     employee : Association to Employee;
     leaveType : Association to LeaveType;
     startDt : Date;

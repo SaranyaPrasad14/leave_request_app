@@ -1,0 +1,9 @@
+code,name
+PR,Present
+AB,Absent
+LV,On Leave
+HL,Half Day Leave
+WO,Weekly Off
+HO,Holiday
+DL,Delayed
+EX,Excused
